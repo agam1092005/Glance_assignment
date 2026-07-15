@@ -1,0 +1,36 @@
+# ── Dataset & Index (large binaries — don't commit) ──────────────────────────
+data/raw/
+data/index/
+dataset/
+
+# ── Python virtual environment ────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── HuggingFace model cache ───────────────────────────────────────────────────
+.cache/
+
+# ── Jupyter / notebooks ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Logs & temp ───────────────────────────────────────────────────────────────
+*.log
+*.tmp

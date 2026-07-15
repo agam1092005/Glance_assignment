@@ -1,0 +1,17 @@
+# Core ML / retrieval
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.35.0   # FashionCLIP (CLIPModel) + BLIP-ITM (BlipForImageTextRetrieval)
+
+# Image processing
+Pillow>=9.0.0
+
+# Vector indexing (used by indexer to persist the FAISS index)
+# NOTE: faiss-cpu is NOT used in the retriever hot-path due to an OpenMP
+# conflict with PyTorch on macOS/Python 3.14. The retriever uses pure NumPy
+# cosine search (query @ embeddings.T) which is equally fast at ≤10K images.
+# For >100K images, swap the numpy search back to FAISS.
+faiss-cpu>=1.7.4
+
+# Numerical computing
+numpy>=1.24.0
